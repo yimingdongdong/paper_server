@@ -1,53 +1,53 @@
 # AI x Bio 每日情报
 
-> 生成时间 2026-11-29 08:10，由 DeepSeek 精筛。
+> 生成时间 2026-12-01 16:52，由 DeepSeek 精筛。
 
 ## 今日重点
 
 ### 1. [Science] Atomic functional site scaffolding in biopolymers with RFdiffusion3
-**一句话点评**：RFdiffusion 系列最新迭代，实现生物聚合物中原子级功能位点的 scaffold 设计，是蛋白质/多肽设计方向的重要方法进展。
+**一句话点评**：RFdiffusion 系列最新迭代，实现生物聚合物中原子级功能位点的 scaffolding，是蛋白质/多肽设计生成模型的重要进展。
 原文：https://www.science.org/doi/abs/10.1126/science.aeh2982?af=R
 
 ### 2. [Nature Machine Intelligence] Generating proteins with computationally predicted functions and multiple states via multimodal diffusion
-**一句话点评**：ProDiT 多模态扩散模型生成功能条件化、多构象状态的蛋白质，直接推进蛋白质生成设计的能力边界。
+**一句话点评**：ProDiT 多模态扩散模型，可生成功能条件化、多构象状态的蛋白质，拓展了生成式蛋白设计的边界。
 原文：https://www.nature.com/articles/s42256-026-01329-2
 
 ### 3. [Nature Machine Intelligence] Generating proteins with complex functions
-**一句话点评**：与上条配套的 News & Views，评述将序列、结构与功能上下文联合建模的生成式蛋白设计思路。
+**一句话点评**：配套 News & Views，评述将序列、结构与功能上下文联合建模的简单生成模型，可设计指定分子功能与多结构状态的蛋白。
 原文：https://www.nature.com/articles/s42256-026-01330-9
 
-### 4. [Nature Machine Intelligence] Accelerating inverse materials design using generative diffusion models with reinforcement learning
-**一句话点评**：用 RL 微调扩散模型做逆向材料/晶体设计，扩散生成+性质优化的技术路线对分子生成有直接借鉴价值。
-原文：https://www.nature.com/articles/s42256-026-01334-5
-
-### 5. [arXiv] Guidance as Variance Matching
-**一句话点评**：重新解释 diffusion guidance 的机制——引导并非改善后验均值预测而是恢复方差，提出方差匹配的闭式引导尺度规则，属扩散模型基础技术迭代。
-原文：https://arxiv.org/abs/2611.34801v1
-
-### 6. [Nature Computational Science] Richer data improve predictions of T cell receptor binding to specific antigens
-**一句话点评**：Hi-TPH 大规模层级 TCR–抗原结合数据集，蛋白语言模型在其上超越现有工具，属 binding/蛋白语言模型方向。
-原文：https://www.nature.com/articles/s43588-026-01109-3
-
-### 7. [Nature Machine Intelligence] A measurement noise scaling law for cellular representation learning
-**一句话点评**：细胞表征学习中模型性能与训练数据噪声的标度律，对单细胞/细胞状态建模有方法论意义。
+### 4. [Nature Machine Intelligence] A measurement noise scaling law for cellular representation learning
+**一句话点评**：揭示细胞表征学习性能与训练数据噪声之间的标度律，对单细胞/细胞状态建模有直接指导意义。
 原文：https://www.nature.com/articles/s42256-026-01332-7
 
-### 8. [Nature] Watch out, AlphaFold: Claude and ChatGPT's new biology skills wow scientists
-**一句话点评**：报道通用 LLM 展现蛋白设计与序列/结构预测能力，涉及 LLM 用于生物设计的前沿动态，值得关注。
-原文：https://www.nature.com/articles/d41586-026-03836-z
+### 5. [arXiv] Tempering Does Not Commute with Diffusion: Posterior-Covariance Geometry of Noisy Scores
+**一句话点评**：分析扩散模型中 tempering 与加噪不可交换性，给出后验协方差几何刻画，属 score-based/diffusion 理论迭代。
+原文：https://arxiv.org/abs/2611.41505v1
 
-### 9. [arXiv] Not all world models can doubt: how training objective and architecture shape epistemic uncertainty in JEPA and RSSM world models
-**一句话点评**：系统比较 JEPA 与 RSSM world model 中训练目标与架构如何塑造认知不确定性，属 world model/JEPA 方向。
-原文：https://arxiv.org/abs/2611.34830v1
+### 6. [arXiv] Reciprocal World Models: Mutual Refinement of Planning and Imagination
+**一句话点评**：提出规划与想象相互修正的世界模型，用 masked discrete diffusion 联合生成推理、动作与观测。
+原文：https://arxiv.org/abs/2611.41827v1
 
-### 10. [arXiv] Do We Still Need Reinforcement Learning When We Can Read the World Model?
-**一句话点评**：让 LLM coding agent 直接阅读可读 world model 源码合成控制策略，探讨 world model 与 RL 的替代关系。
-原文：https://arxiv.org/abs/2611.34656v1
+### 7. [arXiv] GOLeWM: Learning Object-Centric World Models with Joint Global and Slot Prediction
+**一句话点评**：基于 JEPA 框架的物体中心世界模型，联合全局与 slot 预测，属 world model/JEPA 方向。
+原文：https://arxiv.org/abs/2611.41536v1
 
-### 11. [arXiv] Tune for Retention, Not Just Gain: SFT Forgets Far Less than You Think
-**一句话点评**：挑战 SFT 易致灾难性遗忘的共识，指出超参选择可大幅缓解，属 LLM 训练/后训练技巧。
-原文：https://arxiv.org/abs/2611.34579v1
+### 8. [Nature Machine Intelligence] Multi-large language model systems exhibit robust semantic collapse
+**一句话点评**：多 LLM 闭环对话出现语义坍缩，13 种干预均无法可靠逆转，属 LLM 行为研究中有信息量的发现。
+原文：https://www.nature.com/articles/s42256-026-01345-2
 
-### 12. [arXiv] Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning
-**一句话点评**：混合任务 RL 统一训练 agent 策略并支持持续扩展，属 Agent/多智能体框架方向。
-原文：https://arxiv.org/abs/2611.34703v1
+### 9. [arXiv] When and Why Muon Wins: A Complexity-Theoretic Separation from SGD
+**一句话点评**：从复杂度理论给出 Muon 相对 SGD 的严格分离，属 LLM 训练优化技巧的理论进展。
+原文：https://arxiv.org/abs/2611.41906v1
+
+### 10. [arXiv] EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training
+**一句话点评**：面向工具使用 Agent 后训练的环境闭环优化，属 Agent 框架/后训练方向。
+原文：https://arxiv.org/abs/2611.41901v1
+
+### 11. [arXiv] Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards
+**一句话点评**：重新框定 RLVR 的训练-推理失配问题，主张训练 sampler，属 LLM 后训练技巧。
+原文：https://arxiv.org/abs/2611.41862v1
+
+### 12. [arXiv] Hodge Spectral Concentration in Simplicial Complex Neural Networks
+**一句话点评**：用 Hodge 分解刻画单纯复形神经网络的传播动力学，属几何深度学习/拓扑 GNN 方向。
+原文：https://arxiv.org/abs/2611.41894v1
