@@ -1,53 +1,65 @@
 # AI x Bio 每日情报
 
-> 生成时间 2026-12-06 08:24，由 DeepSeek 精筛。
+> 生成时间 2026-12-07 09:15，由 DeepSeek 精筛。
 
 ## 今日重点
 
-### 1. [Nature] A general framework for modelling realistic protein evolution in time
-**一句话点评**：PEINT 用深度学习建模整条蛋白序列随时间演化的过程，同时服务于系统发育推断与蛋白工程，是蛋白语言模型/进化建模方向值得关注的新框架。
+### 1. [arXiv] Shoal: Hundreds of docked ligands per second on a single GPU
+**一句话点评**：面向超大规模虚拟筛选的 GPU 对接引擎，兼顾快速构象搜索与低显存占用，直接服务于小分子药物发现流程。
+原文：https://arxiv.org/abs/2612.07960v1
+
+### 2. [arXiv] Steering Flexible-Size Molecular Generation via RL on Trans-Dimensional Flows
+**一句话点评**：把变维（插入/删除）生成过程建模为参数化动作 MDP，用 RL 微调 flexible-size 分子生成模型，是 flow 类生成模型与分子设计的交叉迭代。
+原文：https://arxiv.org/abs/2612.07744v1
+
+### 3. [arXiv] Electron Density as an Inductive Bias for Molecular Representation Learning
+**一句话点评**：以电子密度作为分子表示学习的归纳偏置，在药物发现常见的低数据场景下可能带来增益，值得关注其表示学习设计。
+原文：https://arxiv.org/abs/2612.07781v1
+
+### 4. [arXiv] EasyNanoDuo: gradient consensus for dual-objective protein design
+**一句话点评**：面向双目标（如区分突变型/野生型、磷酸化肽识别）的蛋白质序列设计，梯度共识思路对多目标 binder 设计有实用价值。
+原文：https://arxiv.org/abs/2612.07752v1
+
+### 5. [Nature] A general framework for modelling realistic protein evolution in time
+**一句话点评**：PEINT 用深度学习建模整条蛋白序列的时序演化，同时服务系统发育推断与蛋白质工程，是蛋白生成/演化建模的重要框架。
 原文：https://www.nature.com/articles/s41586-026-11370-1
 
-### 2. [arXiv] Towards Training Your Language Flow Model from Scratch
-**一句话点评**：给出从零训练语言 flow model 的可扩展配方（FLUNG 8B，variational flow matching），并在受控对比中显示 flow 模型在并行解码下比离散 diffusion 更稳健，属于 flow matching 技术迭代的重要参考。
-原文：https://arxiv.org/abs/2612.06003v1
+### 6. [arXiv] Sparse Autoencoder Features Causally Influence Active-Site Token Predictions
+**一句话点评**：用 SAE 与因果干预解析 ESM-2 的酶功能表示，定位到活性位点相关特征，对蛋白质语言模型的可解释性与功能预测有直接意义。
+原文：https://arxiv.org/abs/2612.07896v1
 
-### 3. [arXiv] Diffusion Adaptation Under Distribution Shifts via Distributionally Robust Optimization
-**一句话点评**：针对扩散模型微调在分布偏移（含蛋白 backbone 类别比例变化）下的脆弱性，提出分组分布鲁棒生成优化 GDRGO，对分子/蛋白生成的下游适配有直接借鉴意义。
-原文：https://arxiv.org/abs/2612.06059v1
+### 7. [arXiv] General-purpose language models predict variant effects across molecular systems
+**一句话点评**：系统评测通用 LLM 在零样本/少样本下预测突变效应，部分匹配或超越专用生物模型，涉及蛋白/分子系统的变异效应建模。
+原文：https://arxiv.org/abs/2612.07874v1
 
-### 4. [arXiv] Chance-Constrained Flow Optimization
-**一句话点评**：把 flow/diffusion 的 steering 从“平均奖励”推广到“满足条件的概率约束”，是生成模型可控优化的方法学推进。
-原文：https://arxiv.org/abs/2612.05770v1
+### 8. [arXiv] RNAcoder: Tokenizing RNA Structure with Local All-Atom Autoencoders
+**一句话点评**：将蛋白结构 tokenization 思路扩展到 RNA，兼顾碱基配对与化学修饰，是结构表示学习与生成建模的基础设施型工作。
+原文：https://arxiv.org/abs/2612.07777v1
 
-### 5. [arXiv] Flow-based Slice Sampling
-**一句话点评**：用 conditional flow matching 学习 slice 分布族，把 flow matching 引入贝叶斯采样，属于生成模型与采样算法的交叉技术迭代。
-原文：https://arxiv.org/abs/2612.06030v1
+### 9. [arXiv] Operon-aware graph models for bacterial stress dynamics, epistasis, and cross-species benchmarking
+**一句话点评**：面向细菌基因表达跨环境预测的操纵子感知图模型与零泄漏多物种基准，属于细胞状态/基因表达建模方向。
+原文：https://arxiv.org/abs/2612.07818v1
 
-### 6. [arXiv] Flow Neural Processes: Efficient Probabilistic Inference via Amortized Probability Flows
-**一句话点评**：用 flow matching 统一神经过程的表达性与推断效率，是 flow-based 概率建模在函数分布学习上的扩展。
-原文：https://arxiv.org/abs/2612.05828v1
+### 10. [arXiv] HyFF: Atomic Foundation Models on the Speed-Accuracy Frontier
+**一句话点评**：面向分子与材料模拟的原子基础模型，主打速度-精度 Pareto 前沿，与分子表示和力场建模相关。
+原文：https://arxiv.org/abs/2612.07616v1
 
-### 7. [arXiv] LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration
-**一句话点评**：利用 AdaLN 调制参数的低秩特性做免训练特征缓存，降低 DiT 推理显存开销，属于 diffusion 加速的工程向迭代。
-原文：https://arxiv.org/abs/2612.06318v1
+### 11. [arXiv] Denoising Predictive Coding: End-to-End Generative World Models
+**一句话点评**：把视频生成模型改造成 JEPA 式端到端随机 world model，是 world model 与生成建模结合的技术迭代。
+原文：https://arxiv.org/abs/2612.07941v1
 
-### 8. [arXiv] Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning
-**一句话点评**：首个系统的视频 JEPA 预训练 scaling law 研究（5.5M–1.01B 参数、约 17 万小时视频），对 JEPA 路线的可扩展性判断有参考价值。
-原文：https://arxiv.org/abs/2612.06223v1
+### 12. [arXiv] Beyond Pixels: Grounding Video World Models with State-Centric Information
+**一句话点评**：指出 VAE 隐空间对 world model 的局限，主张用状态中心信息 grounding 视频 world model，属 world model 表示设计讨论。
+原文：https://arxiv.org/abs/2612.07837v1
 
-### 9. [arXiv] Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours
-**一句话点评**：给出低成本从零训练视频 diffusion world model 的配方（压缩 latent + 因果 diffusion），world model 方向的可复现性进展。
-原文：https://arxiv.org/abs/2612.06312v1
-
-### 10. [arXiv] Learning to Learn Experiential Knowledge
-**一句话点评**：研究把任务轨迹转化为可复用文本知识、并从后续任务结果学习记忆更新策略，属于 LLM 经验学习/后训练技巧范畴。
-原文：https://arxiv.org/abs/2612.06319v1
-
-### 11. [Nature Machine Intelligence] Multi-large language model systems exhibit robust semantic collapse
-**一句话点评**：多 LLM 闭环对话出现“词汇扩张但语义收窄”的语义坍缩，且 13 种干预均无法可靠逆转，对多智能体系统的行为研究有警示意义。
+### 13. [Nature Machine Intelligence] Multi-large language model systems exhibit robust semantic collapse
+**一句话点评**：多 LLM 闭环对话出现语义坍缩且 13 种干预均难逆转，对多智能体系统的行为研究有警示意义。
 原文：https://www.nature.com/articles/s42256-026-01345-2
 
-### 12. [arXiv] Waiting for Gödel: Do Self-Improving Agents Improve at Improving?
-**一句话点评**：区分自改进 agent 的“编辑者/目标”两种角色，指出基准加速不能可靠指示递归自改进能力，是 agent 行为研究的方法论反思。
-原文：https://arxiv.org/abs/2612.06167v1
+### 14. [arXiv] AI Agents Can Self-Govern
+**一句话点评**：基于 Ostrom 框架研究 agent swarm 能否自主治理集体不当行为，属多智能体框架与 agent 行为研究。
+原文：https://arxiv.org/abs/2612.07908v1
+
+### 15. [arXiv] Unifying Reasoning and Planning through Energy Minimization
+**一句话点评**：用统一能量最小化目标统一推理与规划，与 reasoning model 的测试时计算思路相关。
+原文：https://arxiv.org/abs/2612.07853v1
