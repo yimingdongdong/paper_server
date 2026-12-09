@@ -1,65 +1,65 @@
 # AI x Bio 每日情报
 
-> 生成时间 2026-12-07 09:15，由 DeepSeek 精筛。
+> 生成时间 2026-12-09 12:11，由 DeepSeek 精筛。
 
 ## 今日重点
 
-### 1. [arXiv] Shoal: Hundreds of docked ligands per second on a single GPU
-**一句话点评**：面向超大规模虚拟筛选的 GPU 对接引擎，兼顾快速构象搜索与低显存占用，直接服务于小分子药物发现流程。
-原文：https://arxiv.org/abs/2612.07960v1
+### 1. [arXiv] Chemical Knowledge Distilled from Language Models Improves Environmental Biodegradability Prediction of Small Molecules
+**一句话点评**：将 LLM 的化学知识蒸馏进 GNN，用于小分子生物降解性（OECD 301D）预测，直接对应小分子 ADMET 与表示学习方向。
+原文：https://arxiv.org/abs/2612.13310v1
 
-### 2. [arXiv] Steering Flexible-Size Molecular Generation via RL on Trans-Dimensional Flows
-**一句话点评**：把变维（插入/删除）生成过程建模为参数化动作 MDP，用 RL 微调 flexible-size 分子生成模型，是 flow 类生成模型与分子设计的交叉迭代。
-原文：https://arxiv.org/abs/2612.07744v1
+### 2. [arXiv] Noise Schedule Tuning for Flow Matching
+**一句话点评**：系统研究 flow matching 中噪声调度（noise schedule）对生成性能的影响，属于 flow matching 技术迭代的核心理论工作。
+原文：https://arxiv.org/abs/2612.13634v1
 
-### 3. [arXiv] Electron Density as an Inductive Bias for Molecular Representation Learning
-**一句话点评**：以电子密度作为分子表示学习的归纳偏置，在药物发现常见的低数据场景下可能带来增益，值得关注其表示学习设计。
-原文：https://arxiv.org/abs/2612.07781v1
+### 3. [arXiv] Overlapotron: Zero-Shot Molecular Transfer for Quantum State Preparation
+**一句话点评**：用等变分子轨道编码器从分子本身零样本预测量子态制备电路，涉及等变网络与分子表示学习，与分子生成/量子化学交叉。
+原文：https://arxiv.org/abs/2612.13434v1
 
-### 4. [arXiv] EasyNanoDuo: gradient consensus for dual-objective protein design
-**一句话点评**：面向双目标（如区分突变型/野生型、磷酸化肽识别）的蛋白质序列设计，梯度共识思路对多目标 binder 设计有实用价值。
-原文：https://arxiv.org/abs/2612.07752v1
+### 4. [arXiv] Open-ended and auditable chemical discovery with AI agents
+**一句话点评**：SpecDeck 智能体框架对实验测量数据做开放式、可审计的化学分析，连接 Agent 框架与化学发现，与分子/药物设计流程相关。
+原文：https://arxiv.org/abs/2612.13505v1
 
-### 5. [Nature] A general framework for modelling realistic protein evolution in time
-**一句话点评**：PEINT 用深度学习建模整条蛋白序列的时序演化，同时服务系统发育推断与蛋白质工程，是蛋白生成/演化建模的重要框架。
-原文：https://www.nature.com/articles/s41586-026-11370-1
+### 5. [arXiv] Approximate Bayesian inversion of geophysical data using flow maps
+**一句话点评**：将 corrected diffusion posterior sampling 适配到 flow map 设定，属于 diffusion/flow 生成模型的方法迭代（虽为地球物理应用，但技术本身可迁移）。
+原文：https://arxiv.org/abs/2612.13490v1
 
-### 6. [arXiv] Sparse Autoencoder Features Causally Influence Active-Site Token Predictions
-**一句话点评**：用 SAE 与因果干预解析 ESM-2 的酶功能表示，定位到活性位点相关特征，对蛋白质语言模型的可解释性与功能预测有直接意义。
-原文：https://arxiv.org/abs/2612.07896v1
+### 6. [arXiv] What Memory Do World Models Need?
+**一句话点评**：讨论交互式视频 world model 的记忆压缩与历史选择权衡，属于 world model 方向的可读分析。
+原文：https://arxiv.org/abs/2612.13504v1
 
-### 7. [arXiv] General-purpose language models predict variant effects across molecular systems
-**一句话点评**：系统评测通用 LLM 在零样本/少样本下预测突变效应，部分匹配或超越专用生物模型，涉及蛋白/分子系统的变异效应建模。
-原文：https://arxiv.org/abs/2612.07874v1
+### 7. [arXiv] WorldAA: A Unified Framework for World Model Evaluation and Capability Analysis
+**一句话点评**：统一 world model 评测框架，覆盖四类任务与八个能力维度，对 world model 研究有基准价值。
+原文：https://arxiv.org/abs/2612.13258v1
 
-### 8. [arXiv] RNAcoder: Tokenizing RNA Structure with Local All-Atom Autoencoders
-**一句话点评**：将蛋白结构 tokenization 思路扩展到 RNA，兼顾碱基配对与化学修饰，是结构表示学习与生成建模的基础设施型工作。
-原文：https://arxiv.org/abs/2612.07777v1
+### 8. [arXiv] Training Language Models to Orchestrate Their Own Exploration
+**一句话点评**：针对 CoT 中的“探索收缩”现象提出多智能体编排训练，属于 LLM 推理/后训练与 Agent 框架方向。
+原文：https://arxiv.org/abs/2612.13552v1
 
-### 9. [arXiv] Operon-aware graph models for bacterial stress dynamics, epistasis, and cross-species benchmarking
-**一句话点评**：面向细菌基因表达跨环境预测的操纵子感知图模型与零泄漏多物种基准，属于细胞状态/基因表达建模方向。
-原文：https://arxiv.org/abs/2612.07818v1
+### 9. [arXiv] Recovery, Transfer and Forgetting with On-Policy Distillation
+**一句话点评**：系统研究 on-policy distillation 中学生模型继承、迁移与遗忘的规律，属于 LLM 后训练技巧。
+原文：https://arxiv.org/abs/2612.13544v1
 
-### 10. [arXiv] HyFF: Atomic Foundation Models on the Speed-Accuracy Frontier
-**一句话点评**：面向分子与材料模拟的原子基础模型，主打速度-精度 Pareto 前沿，与分子表示和力场建模相关。
-原文：https://arxiv.org/abs/2612.07616v1
+### 10. [arXiv] The Block Boundary Curse: How Block Diffusion Language Models Bring Back the Reversal Curse
+**一句话点评**：揭示 block diffusion 语言模型跨块自回归导致 reversal curse 回归，属于 diffusion LM 技术迭代中的机制性发现。
+原文：https://arxiv.org/abs/2612.13531v1
 
-### 11. [arXiv] Denoising Predictive Coding: End-to-End Generative World Models
-**一句话点评**：把视频生成模型改造成 JEPA 式端到端随机 world model，是 world model 与生成建模结合的技术迭代。
-原文：https://arxiv.org/abs/2612.07941v1
+### 11. [arXiv] Not All Errors Are Final: Hallucination Mitigation as Trajectory Search in Diffusion Language Models
+**一句话点评**：把 diffusion LM 的幻觉缓解建模为去噪轨迹搜索，属于 diffusion 语言模型的方法迭代。
+原文：https://arxiv.org/abs/2612.13589v1
 
-### 12. [arXiv] Beyond Pixels: Grounding Video World Models with State-Centric Information
-**一句话点评**：指出 VAE 隐空间对 world model 的局限，主张用状态中心信息 grounding 视频 world model，属 world model 表示设计讨论。
-原文：https://arxiv.org/abs/2612.07837v1
+### 12. [arXiv] AgentBlackBox: Learning Counterfactual World Models for Debugging and Repairing Language Agents
+**一句话点评**：用反事实 world model 对语言 Agent 失败轨迹做诊断与修复，连接 Agent 框架与 world model。
+原文：https://arxiv.org/abs/2612.13437v1
 
-### 13. [Nature Machine Intelligence] Multi-large language model systems exhibit robust semantic collapse
-**一句话点评**：多 LLM 闭环对话出现语义坍缩且 13 种干预均难逆转，对多智能体系统的行为研究有警示意义。
-原文：https://www.nature.com/articles/s42256-026-01345-2
+### 13. [arXiv] Knowing or Deferring? Decomposing Subject-Level Sycophancy in LLMs
+**一句话点评**：提出阈值视角分解 LLM 谄媚行为中“不知道”与“顺从用户”两种成因，属于 LLM 行为研究。
+原文：https://arxiv.org/abs/2612.13486v1
 
-### 14. [arXiv] AI Agents Can Self-Govern
-**一句话点评**：基于 Ostrom 框架研究 agent swarm 能否自主治理集体不当行为，属多智能体框架与 agent 行为研究。
-原文：https://arxiv.org/abs/2612.07908v1
+### 14. [arXiv] Evaluating Multilingual Sycophancy in Frontier Large Language Models
+**一句话点评**：构建多语言谄媚基准，揭示非英语场景下更严重的谄媚问题，属于 LLM 行为研究。
+原文：https://arxiv.org/abs/2612.13262v1
 
-### 15. [arXiv] Unifying Reasoning and Planning through Energy Minimization
-**一句话点评**：用统一能量最小化目标统一推理与规划，与 reasoning model 的测试时计算思路相关。
-原文：https://arxiv.org/abs/2612.07853v1
+### 15. [Nature Machine Intelligence] What makes a good research-oriented large language model?
+**一句话点评**：NMI 评论文章，讨论面向科研的 LLM 应具备何种特质，属于 LLM 行为/能力研究的观点性内容。
+原文：https://www.nature.com/articles/s42256-026-01354-1
