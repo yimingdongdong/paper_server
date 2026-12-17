@@ -1,6 +1,6 @@
 # AI x Bio 每日情报
 
-> 生成时间 2026-12-16 11:59，由 DeepSeek 精筛。
+> 生成时间 2026-12-17 06:47，由 DeepSeek 精筛。
 
 ## 今日重点
 
@@ -8,58 +8,58 @@
 **一句话点评**：立体化学感知的扩散模型在 ChEMBL3D 上训练，可生成接近量子力学精度的低能分子构象，直接服务于分子生成与药物设计。
 原文：https://www.nature.com/articles/s43588-026-01072-z
 
-### 2. [Nature Computational Science] Multimodal spectroscopy-driven reconstruction of three-dimensional molecular structures using a conditional diffusion model
-**一句话点评**：SpecDiffMol 用条件扩散模型从分子式与多模态谱图直接重建 3D 分子结构，是分子结构解析与构象追踪的新范式。
-原文：https://www.nature.com/articles/s43588-026-01087-6
+### 2. [Nature Machine Intelligence] From implicit learning to explicit structural constraints for efficient protein language modeling
+**一句话点评**：ProteinSage 在预训练中显式整合预测的结构关系，提升结构表征与效率，并实现仅凭序列发现经实验验证的视紫红质，属于蛋白质语言模型与结构预测方向。
+原文：https://www.nature.com/articles/s42256-026-01344-3
 
-### 3. [Nature] New AlphaFold model maps hidden chemical signals in cells
-**一句话点评**：AlphaFold 新模型预测激酶活性，被视为未来虚拟细胞的重要组件，直接关联虚拟细胞与蛋白质功能建模。
-原文：https://www.nature.com/articles/d41586-026-04042-7
+### 3. [arXiv] Multi-Order SO(3) Rotation Gram Geometry and Differentiable Riemannian Gauss-Newton Decoding for 3D Molecular Alignment and Ligand Overlay
+**一句话点评**：针对 SO(3)/SE(3) 等变 GNN 的高阶球张量特征与刚体姿态解码接口，提出旋转 Gram 几何与可微黎曼 Gauss-Newton 解码，直接关联分子对齐与配体叠合。
+原文：https://arxiv.org/abs/2612.27006v1
 
-### 4. [arXiv] Local path spectral learning for protein-ligand binding affinity prediction
-**一句话点评**：提出持久局部路径拉普拉斯（PLPL）多尺度谱描述子，用于蛋白-配体结合亲和力预测，属结构药物发现中的表示学习。
-原文：https://arxiv.org/abs/2612.24693v1
+### 4. [arXiv] Gauge Freedom as a Numerical Design Variable
+**一句话点评**：从数值设计角度利用生成模型速度场的规范自由度提升采样精度，涉及 flow matching 与 ODE 数值积分，属于生成模型技术迭代。
+原文：https://arxiv.org/abs/2612.26990v1
 
-### 5. [Nature Machine Intelligence] Cumulative agentic skill creation through autonomous development and evolution
-**一句话点评**：CASCADE 是自演化多智能体系统，通过持续学习与自我反思积累科研技能，在材料与化学基准上超越 Claude Code 等，属 Agent 框架方向。
+### 5. [arXiv] Why JEPA and LeJEPA Can Fail at Every Global Optimum: A Mathematical Impossibility Result for Predictive Representation Learning
+**一句话点评**：构造反例证明 JEPA/LeJEPA 在全局最优处仍可能丢失任务所需信息，对预测式表示学习的目标设计有直接警示意义。
+原文：https://arxiv.org/abs/2612.26987v1
+
+### 6. [arXiv] Compress the Observation, Not the Representation: Context-Level Information Bottleneck for JEPA
+**一句话点评**：将信息瓶颈施加于上下文观测而非表示本身，抑制 JEPA 中的视图特异噪声，属于 JEPA 表示学习的改进。
+原文：https://arxiv.org/abs/2612.26729v1
+
+### 7. [arXiv] Time Is a Rotation: JEPA with Unitary Spectral Dynamics for Multivariate Time Series
+**一句话点评**：用闭式酉相位旋转替代黑盒预测器构建谱 JEPA，改善多变量时间序列的外推与可解释性。
+原文：https://arxiv.org/abs/2612.26644v1
+
+### 8. [Nature Machine Intelligence] Cumulative agentic skill creation through autonomous development and evolution
+**一句话点评**：CASCADE 是自演化多智能体系统，通过持续学习与自我反思积累科研技能，在材料与化学基准上超越 Claude Code 等，属于 Agent 框架方向。
 原文：https://www.nature.com/articles/s42256-026-01350-5
 
-### 6. [arXiv] Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors
-**一句话点评**：用闭式各向异性预测器（AP-JEPA）解决 JEPA 世界模型中的旋转歧义，直接对应 JEPA / world model 方向。
-原文：https://arxiv.org/abs/2612.24874v1
-
-### 7. [Nature Machine Intelligence] Methodological guidelines for reproducible empirical research with large language models as research subjects
-**一句话点评**：面向“以 LLM 为研究对象”的可复现实证研究给出方法学规范，属 LLM 行为研究方法论。
+### 9. [Nature Machine Intelligence] Methodological guidelines for reproducible empirical research with large language models as research subjects
+**一句话点评**：将行为科学与统计学标准迁移到“LLM 作为被试”的研究，提升可复现性与推断质量，属于 LLM 行为研究方法论。
 原文：https://www.nature.com/articles/s42256-026-01355-0
 
-### 8. [Nature Computational Science] Can interacting AI agents reproduce human behavior?
-**一句话点评**：用经典供应链博弈检验交互式 LLM 智能体能否复现人类行为，发现其订单波动被夸大，属 LLM 行为研究。
-原文：https://www.nature.com/articles/s43588-026-01081-y
+### 10. [arXiv] ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning
+**一句话点评**：借鉴预测市场机制让多智能体“押注反多数”，缓解从众与多数投票缺陷，提升多智能体推理。
+原文：https://arxiv.org/abs/2612.26870v1
 
-### 9. [arXiv] Don't Restart the Loop: Carrying State in Looped Diffusion Language Models
-**一句话点评**：在循环扩散语言模型中跨去噪步传递隐藏状态，属 diffusion 生成模型的技术迭代。
-原文：https://arxiv.org/abs/2612.24815v1
+### 11. [arXiv] Agensh 1.5: Advancing the Cost-Performance Pareto Frontier with Multi-Agent Intelligence
+**一句话点评**：自组织多智能体 harness，提出“智能体数量是新的测试时扩展维度”，推进成本-性能帕累托前沿。
+原文：https://arxiv.org/abs/2612.26966v1
 
-### 10. [arXiv] BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget
-**一句话点评**：对冻结 DiT 做一次剪枝即可适配任意预算，属 diffusion 模型推理效率的技术改进。
-原文：https://arxiv.org/abs/2612.25139v1
+### 12. [arXiv] Object-side Representation Engineering: Social Representations and their Function in Large Language Models
+**一句话点评**：从激活空间提取模型对他人社会印象的线性方向，研究多智能体场景下的社会表征与行为，属于 LLM 行为与可解释性。
+原文：https://arxiv.org/abs/2612.27167v1
 
-### 11. [arXiv] Breaking the Orchestration Monoculture: Training Generalizable LLM Agents via Multi-Orchestration RL
-**一句话点评**：用多编排强化学习训练可泛化的 LLM 智能体，突破单一 ReAct 编排的归纳偏置，属 Agent 训练技巧。
-原文：https://arxiv.org/abs/2612.24687v1
+### 13. [arXiv] EtherWM: Large Video Models for Minute-Long Robot World Modeling
+**一句话点评**：基于 33B 视频模型做分钟级机器人 world model，结合显式转移预测与学习式 flow correction，涉及 flow matching 与 world model。
+原文：https://arxiv.org/abs/2612.26939v1
 
-### 12. [arXiv] CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers
-**一句话点评**：针对 LLM 智能体长期记忆中的事实冲突，提出基于“确定答案”的可靠记忆机制，属 Agent 框架。
-原文：https://arxiv.org/abs/2612.24625v1
+### 14. [arXiv] PAWM+: A Policy-Agnostic Plug-in World Model for Generalist Production Scheduling via Latent Action Imagination
+**一句话点评**：面向通用生产调度的即插即用 world model，在潜空间想象候选动作后果，属于 world model 应用。
+原文：https://arxiv.org/abs/2612.26977v1
 
-### 13. [arXiv] BoRSI: Brain-Oriented Recursive Self-Improvement for Agents
-**一句话点评**：借鉴互补学习系统与睡眠记忆巩固的递归自我改进智能体，属 Agent 框架与记忆泛化方向。
-原文：https://arxiv.org/abs/2612.24958v1
-
-### 14. [arXiv] Orthogonal Looped Transformer
-**一句话点评**：约束注意力与 MLP 更新正交于输入隐藏状态，在循环 Transformer 上降低困惑度并提升下游任务，属 LLM 训练技巧。
-原文：https://arxiv.org/abs/2612.24410v1
-
-### 15. [arXiv] SpillKV: Forgetting Is Affordable When Information Is Recoverable（Unbounded-Context Hybrid LLMs with O(1) GPU Memory）
-**一句话点评**：四层记忆架构让混合循环-注意力 LLM 在 O(1) GPU 显存下支持无限上下文，属 LLM 训练/推理技巧。
-原文：https://arxiv.org/abs/2612.24831v1
+### 15. [arXiv] Fast Block Diffusion Training via Multi-Mask Context Sharing
+**一句话点评**：通过多掩码上下文共享提升块扩散语言模型训练的计算利用率，属于 diffusion 生成模型训练技术迭代。
+原文：https://arxiv.org/abs/2612.26899v1
