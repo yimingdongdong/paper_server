@@ -1,65 +1,65 @@
 # AI x Bio 每日情报
 
-> 生成时间 2026-12-17 06:47，由 DeepSeek 精筛。
+> 生成时间 2026-12-18 06:03，由 DeepSeek 精筛。
 
 ## 今日重点
 
-### 1. [Nature Computational Science] Scalable low-energy molecular conformer generation with quantum mechanical accuracy
-**一句话点评**：立体化学感知的扩散模型在 ChEMBL3D 上训练，可生成接近量子力学精度的低能分子构象，直接服务于分子生成与药物设计。
-原文：https://www.nature.com/articles/s43588-026-01072-z
-
-### 2. [Nature Machine Intelligence] From implicit learning to explicit structural constraints for efficient protein language modeling
-**一句话点评**：ProteinSage 在预训练中显式整合预测的结构关系，提升结构表征与效率，并实现仅凭序列发现经实验验证的视紫红质，属于蛋白质语言模型与结构预测方向。
+### 1. [Nature Machine Intelligence] From implicit learning to explicit structural constraints for efficient protein language modeling
+**一句话点评**：ProteinSage 在预训练中显式引入预测的结构关系约束，提升蛋白质语言模型的结构表征与效率，并实现仅凭序列发现实验验证的视紫红质，直接契合蛋白质语言模型方向。
 原文：https://www.nature.com/articles/s42256-026-01344-3
 
-### 3. [arXiv] Multi-Order SO(3) Rotation Gram Geometry and Differentiable Riemannian Gauss-Newton Decoding for 3D Molecular Alignment and Ligand Overlay
-**一句话点评**：针对 SO(3)/SE(3) 等变 GNN 的高阶球张量特征与刚体姿态解码接口，提出旋转 Gram 几何与可微黎曼 Gauss-Newton 解码，直接关联分子对齐与配体叠合。
-原文：https://arxiv.org/abs/2612.27006v1
+### 2. [Nature Computational Science] Intelligent structure prediction and generative design toward the AlphaFold moment for metal–organic frameworks
+**一句话点评**：提出 diffusion + autoregressive 混合架构与结构化表示用于 MOF 的结构预测与生成设计，虽为材料体系，但生成模型架构思路对分子/材料生成有借鉴价值。
+原文：https://www.nature.com/articles/s43588-026-01093-8
 
-### 4. [arXiv] Gauge Freedom as a Numerical Design Variable
-**一句话点评**：从数值设计角度利用生成模型速度场的规范自由度提升采样精度，涉及 flow matching 与 ODE 数值积分，属于生成模型技术迭代。
-原文：https://arxiv.org/abs/2612.26990v1
+### 3. [arXiv] Joint Discrete Diffusion
+**一句话点评**：在冻结的离散扩散骨干上加入低秩线性链 CRF 头建模缺失 token 的联合分布，缓解低步数下独立采样质量崩塌，属于 diffusion 技术迭代。
+原文：https://arxiv.org/abs/2612.29437v1
 
-### 5. [arXiv] Why JEPA and LeJEPA Can Fail at Every Global Optimum: A Mathematical Impossibility Result for Predictive Representation Learning
-**一句话点评**：构造反例证明 JEPA/LeJEPA 在全局最优处仍可能丢失任务所需信息，对预测式表示学习的目标设计有直接警示意义。
-原文：https://arxiv.org/abs/2612.26987v1
+### 4. [arXiv] AutoFlow: Autoregressive Normalizing Flows for Next Vector Prediction
+**一句话点评**：为自回归语言模型加条件 normalizing flow 头做连续向量预测，连接生成式建模与连续信号，属于 flow/normalizing flow 技术迭代。
+原文：https://arxiv.org/abs/2612.29152v1
 
-### 6. [arXiv] Compress the Observation, Not the Representation: Context-Level Information Bottleneck for JEPA
-**一句话点评**：将信息瓶颈施加于上下文观测而非表示本身，抑制 JEPA 中的视图特异噪声，属于 JEPA 表示学习的改进。
-原文：https://arxiv.org/abs/2612.26729v1
+### 5. [arXiv] Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving
+**一句话点评**：针对 flow-matching 动作头的闭环后训练配方与可扩展基础设施，对 flow matching 训练方法有参考意义（应用在驾驶策略）。
+原文：https://arxiv.org/abs/2612.29249v1
 
-### 7. [arXiv] Time Is a Rotation: JEPA with Unitary Spectral Dynamics for Multivariate Time Series
-**一句话点评**：用闭式酉相位旋转替代黑盒预测器构建谱 JEPA，改善多变量时间序列的外推与可解释性。
-原文：https://arxiv.org/abs/2612.26644v1
+### 6. [arXiv] DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising
+**一句话点评**：质疑 flow-matching 动作专家必须迭代去噪的假设，用单次前向直接预测动作块，是对 flow matching 推理范式的直接技术挑战。
+原文：https://arxiv.org/abs/2612.29037v1
 
-### 8. [Nature Machine Intelligence] Cumulative agentic skill creation through autonomous development and evolution
-**一句话点评**：CASCADE 是自演化多智能体系统，通过持续学习与自我反思积累科研技能，在材料与化学基准上超越 Claude Code 等，属于 Agent 框架方向。
+### 7. [Nature Machine Intelligence] Cumulative agentic skill creation through autonomous development and evolution
+**一句话点评**：CASCADE 自演化多智能体系统通过持续学习与自我反思积累科研技能，在材料/化学基准上超过 Claude Code 等，属 Agent 框架方向。
 原文：https://www.nature.com/articles/s42256-026-01350-5
 
-### 9. [Nature Machine Intelligence] Methodological guidelines for reproducible empirical research with large language models as research subjects
-**一句话点评**：将行为科学与统计学标准迁移到“LLM 作为被试”的研究，提升可复现性与推断质量，属于 LLM 行为研究方法论。
+### 8. [arXiv] Self-Sparsifying Representations in Joint-Embedding Predictive Architectures
+**一句话点评**：S²-JEPA 从损失曲率自适应控制稀疏化节奏、按码密度校正优化强度，属 JEPA 表示学习方向的技术改进。
+原文：https://arxiv.org/abs/2612.29447v1
+
+### 9. [arXiv] WAMology: What Matters in World Action Modeling
+**一句话点评**：对 world action model 的设计选择做大规模消融（200+ 策略、300 万次闭环试验），为 world model 方向提供系统性经验结论。
+原文：https://arxiv.org/abs/2612.29375v1
+
+### 10. [arXiv] DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network
+**一句话点评**：用单个视频扩散网络同时做特征空间 world model 规划与视频生成，属 world model + diffusion 结合。
+原文：https://arxiv.org/abs/2612.29191v1
+
+### 11. [arXiv] SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation
+**一句话点评**：极简 latent flow-matching world-action model，从零训练、低延迟，属 flow matching + world model 交叉。
+原文：https://arxiv.org/abs/2612.29342v1
+
+### 12. [Nature Machine Intelligence] Methodological guidelines for reproducible empirical research with large language models as research subjects
+**一句话点评**：为“以 LLM 为研究对象”的实证研究提出可复现方法学指南，属 LLM 行为研究方法论。
 原文：https://www.nature.com/articles/s42256-026-01355-0
 
-### 10. [arXiv] ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning
-**一句话点评**：借鉴预测市场机制让多智能体“押注反多数”，缓解从众与多数投票缺陷，提升多智能体推理。
-原文：https://arxiv.org/abs/2612.26870v1
+### 13. [arXiv] To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges
+**一句话点评**：揭示用 LLM judge 做 RL 奖励时学到的隐藏偏见可逃过 CoT 监控与白盒可解释性检测，属 LLM 训练/后训练与行为研究。
+原文：https://arxiv.org/abs/2612.29341v1
 
-### 11. [arXiv] Agensh 1.5: Advancing the Cost-Performance Pareto Frontier with Multi-Agent Intelligence
-**一句话点评**：自组织多智能体 harness，提出“智能体数量是新的测试时扩展维度”，推进成本-性能帕累托前沿。
-原文：https://arxiv.org/abs/2612.26966v1
+### 14. [arXiv] Usersonas: How Language Models Hold and Use Information About the User
+**一句话点评**：追踪模型如何从用户话语与系统提示中构建并“使用”用户画像（usersona），属 LLM 行为研究。
+原文：https://arxiv.org/abs/2612.29034v1
 
-### 12. [arXiv] Object-side Representation Engineering: Social Representations and their Function in Large Language Models
-**一句话点评**：从激活空间提取模型对他人社会印象的线性方向，研究多智能体场景下的社会表征与行为，属于 LLM 行为与可解释性。
-原文：https://arxiv.org/abs/2612.27167v1
-
-### 13. [arXiv] EtherWM: Large Video Models for Minute-Long Robot World Modeling
-**一句话点评**：基于 33B 视频模型做分钟级机器人 world model，结合显式转移预测与学习式 flow correction，涉及 flow matching 与 world model。
-原文：https://arxiv.org/abs/2612.26939v1
-
-### 14. [arXiv] PAWM+: A Policy-Agnostic Plug-in World Model for Generalist Production Scheduling via Latent Action Imagination
-**一句话点评**：面向通用生产调度的即插即用 world model，在潜空间想象候选动作后果，属于 world model 应用。
-原文：https://arxiv.org/abs/2612.26977v1
-
-### 15. [arXiv] Fast Block Diffusion Training via Multi-Mask Context Sharing
-**一句话点评**：通过多掩码上下文共享提升块扩散语言模型训练的计算利用率，属于 diffusion 生成模型训练技术迭代。
-原文：https://arxiv.org/abs/2612.26899v1
+### 15. [arXiv] Self-Induced Livelock in LLM Agent Harnesses
+**一句话点评**：分析 agent harness 中上下文压缩导致的自诱导活锁，属 Agent 框架的工程可靠性问题。
+原文：https://arxiv.org/abs/2612.29384v1
