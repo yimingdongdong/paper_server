@@ -1,65 +1,65 @@
 # AI x Bio 每日情报
 
-> 生成时间 2026-12-23 06:47，由 DeepSeek 精筛。
+> 生成时间 2026-12-24 06:55，由 DeepSeek 精筛。
 
 ## 今日重点
 
 ### 1. [Nature Machine Intelligence] Unlocking diverse molecular binding modes using latent feature sampling
-**一句话点评**：DynaHelix 利用生物分子结构预测模型的潜特征引导多样化结合模式采样，在抗体-抗原、蛋白-蛋白、蛋白-DNA 复合物上同时提升结构精度并将采样预算降低一个数量级，直接命中抗体/结合模式方向。
+**一句话点评**：DynaHelix 利用结构预测模型的隐特征引导多样化结合模式采样，在抗体-抗原、蛋白-蛋白、蛋白-DNA 复合物上提升结构精度并将采样预算降低一个数量级，直接命中抗体/结合模式方向。
 原文：https://www.nature.com/articles/s42256-026-01352-3
 
 ### 2. [Nature Computational Science] Hit or miss: open problems in generative structure-based drug design
-**一句话点评**：Correia 组对生成式 SBDD 的开放问题做系统梳理，指出单轮计算筛选难以产出 lead-like 分子的关键瓶颈，是药物设计方向值得精读的 perspective。
+**一句话点评**：Correia 组系统梳理生成式 SBDD 的关键开放问题，指出单轮计算筛选难以产出类先导化合物，是药物设计生成模型方向的重要观点性文章。
 原文：https://www.nature.com/articles/s43588-026-01104-8
 
-### 3. [arXiv] Non-parametric diffusion models for proteins
-**一句话点评**：OracleDiff 用已知结构检索并平均片段构造近似去噪器，无需训练即可生成可设计的新蛋白，是 diffusion 在蛋白生成上"去神经网络化"的有趣技术路线。
-原文：https://arxiv.org/abs/2612.37480v1
-
-### 4. [Nature Machine Intelligence] Differentiable free-energy surface as a variational approach to directly observing rare events using generative deep learning models
-**一句话点评**：变分生成框架从分子能量直接映射可微自由能面，无需模拟数据即可生成稀有事件构象，揭示反应路径与蛋白折叠态，属生成模型 + 分子物理的交叉方法。
+### 3. [Nature Machine Intelligence] Differentiable free-energy surface as a variational approach to directly observing rare events using generative deep learning models
+**一句话点评**：用变分生成框架从分子能量映射可微自由能面，无需模拟数据即可直接生成稀有事件构象，揭示反应路径与蛋白折叠态，兼具生成模型与蛋白构象建模价值。
 原文：https://www.nature.com/articles/s42256-026-01361-2
 
-### 5. [Nature Computational Science] Using multi-agent reinforcement learning to infer virtual cell models representing cell dynamics and interactions with CellTRIP
-**一句话点评**：CellTRIP 用多智能体强化学习推断虚拟细胞模型，模拟细胞时空动态与相互作用，是虚拟细胞/细胞状态建模方向的直接工作。
+### 4. [Nature Computational Science] Using multi-agent reinforcement learning to infer virtual cell models representing cell dynamics and interactions with CellTRIP
+**一句话点评**：CellTRIP 用多智能体强化学习推断虚拟细胞模型，模拟细胞时空动态与相互作用，是虚拟细胞方向的核心新工作。
 原文：https://www.nature.com/articles/s43588-026-01102-w
 
+### 5. [Nature Machine Intelligence] Biologically informed variational inference enables interpretable cell phenotyping and discovery
+**一句话点评**：NetworkVI 将生物知识嵌入架构做单细胞多组学整合，揭示免疫细胞亚态、衰老特征与 CRISPR 扰动效应，契合细胞状态建模与扰动预测。
+原文：https://www.nature.com/articles/s42256-026-01346-1
+
 ### 6. [Nature Computational Science] Setting cell snapshots in motion
-**一句话点评**：对 CellTRIP 的 News & Views 解读，强调把静态单细胞测量转为可重跑虚拟基因敲除轨迹的思路，可作为虚拟细胞方向的快速入口。
+**一句话点评**：对 CellTRIP 的评论文章，阐述将静态单细胞测量转为可重跑轨迹、支持虚拟基因敲低的思路，可作为虚拟细胞方向的快速导读。
 原文：https://www.nature.com/articles/s43588-026-01110-w
 
-### 7. [arXiv] Scaling Graph Neural Bandits to Million-Molecule Virtual Screening
-**一句话点评**：ScaleGNN-PE 通过参数空间与候选池双重压缩，把图神经 bandit 的分阶段淘汰扩展到百万级分子虚拟筛选，直接对应虚拟筛选 + GNN 方向。
-原文：https://arxiv.org/abs/2612.37496v1
+### 7. [arXiv] Local sheaf spectral analysis of protein-ligand binding energies
+**一句话点评**：提出持久局部层拉普拉斯（PLSL）刻画原子邻域几何与拓扑，用于蛋白-配体结合能预测，属于几何/拓扑深度学习在 binding affinity 上的新尝试。
+原文：https://arxiv.org/abs/2612.39648v1
 
-### 8. [arXiv] AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning
-**一句话点评**：用 α-complex 边界的单纯复形代理分子表面，在保持几何语义的同时消除三角化表面预处理的瓶颈，属蛋白表示学习 + 几何深度学习。
-原文：https://arxiv.org/abs/2612.37254v1
+### 8. [arXiv] Multiparameter Persistent Topological Laplacians for Drug Discovery
+**一句话点评**：多参数持久拓扑拉普拉斯框架整合互补分子属性，用于化合物筛选与优先级排序，是拓扑方法在药物发现中的方法学推进。
+原文：https://arxiv.org/abs/2612.39413v1
 
-### 9. [Nature Computational Science] Welcome to the machine, a new era in enhanced sampling of rare events
-**一句话点评**：讨论机器学习与增强采样协同的 perspective，覆盖生物分子稀有事件模拟的前沿方向，与自由能/构象采样方法迭代相关。
+### 9. [arXiv] What Does Domain Knowledge Add to a Small Protein Language Model?
+**一句话点评**：形式化区分序列计算知识、独立证据知识与标签同源知识，并在 ESM-2 上验证不同增益模式，对蛋白语言模型的知识注入有方法学参考价值。
+原文：https://arxiv.org/abs/2612.39698v1
+
+### 10. [Nature Computational Science] Welcome to the machine, a new era in enhanced sampling of rare events
+**一句话点评**：讨论机器学习与增强采样协同模拟生物分子稀有事件的前景，与自由能面/构象采样方向互补。
 原文：https://www.nature.com/articles/s43588-026-01098-3
 
-### 10. [arXiv] Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training
-**一句话点评**：1B 参数块扩散语言模型，块内均匀状态扩散 + 循环中间层 + 自条件化，以极低算力完成数学/代码/科学推理后训练，是 diffusion 语言模型的技术迭代参考。
-原文：https://arxiv.org/abs/2612.37545v1
+### 11. [Nature] Large language model use distorts the scientific record with hallucinated citations
+**一句话点评**：分析 550 万篇论文发现 AI 幻觉引用急剧上升，且集中于小团队与经验较少作者，属于 LLM 行为与科研生态影响的高影响力实证研究。
+原文：https://www.nature.com/articles/s41586-026-11457-9
 
-### 11. [arXiv] Sequential Data Assimilation using Rolling Diffusion Models with Editable History
-**一句话点评**：滚动扩散 + 可编辑历史架构用于序列数据同化，提出新的 rolling diffusion 结构，属 diffusion 生成模型的方法学进展。
-原文：https://arxiv.org/abs/2612.37501v1
+### 12. [arXiv] The Geometry of Action-Induced Change in World Models
+**一句话点评**：揭示视觉规划 world model 中动作诱导的隐响应局部低维、主导子空间随物理构型旋转，并提出 Locally Linear WM，对 world model 表示几何有启发。
+原文：https://arxiv.org/abs/2612.39633v1
 
-### 12. [arXiv] VoxWM: A Self-Evolving Voxel World Model
-**一句话点评**：以无界显式全局体素图作为唯一跨模块状态接口的解耦式 world model，兼顾空间持久性与可编辑性，属 world model 方向。
-原文：https://arxiv.org/abs/2612.37697v1
+### 13. [arXiv] MV-JEPA: A World Model for Planning across Observation Conditions
+**一句话点评**：跨视角预测的 JEPA 隐空间 world model，解决观测条件变化下的目标条件规划，属 JEPA/world model 方向。
+原文：https://arxiv.org/abs/2612.39254v1
 
-### 13. [arXiv] Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning
-**一句话点评**：针对长时程 LLM agent 的 GRPO 轨迹级优势分配失配问题，提出聚焦式信用分配，属 agent 训练/后训练技巧。
-原文：https://arxiv.org/abs/2612.37570v1
+### 14. [arXiv] Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation
+**一句话点评**：实证检验 JEPA 中高斯匹配/有效秩与下游控制性能并不一致，对 JEPA 表示学习与防坍缩设计有反直觉的警示意义。
+原文：https://arxiv.org/abs/2612.39328v1
 
-### 14. [arXiv] HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent
-**一句话点评**：用 hindsight 信息改进 on-policy 蒸馏，缓解无条件对齐限制探索与教师分布误差传播，属 LLM agent 后训练方法。
-原文：https://arxiv.org/abs/2612.37194v1
-
-### 15. [arXiv] Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions
-**一句话点评**：从 10 万篇 ICLR 投稿中追踪 LLM 对研究者方法选择的影响，属 LLM 行为/科研生态研究，视角独特。
-原文：https://arxiv.org/abs/2612.37726v1
+### 15. [arXiv] Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work
+**一句话点评**：把经典心理学实验嵌入智能体日常工作任务中，缓解训练数据污染问题，属 LLM Agent 行为研究方法学改进。
+原文：https://arxiv.org/abs/2612.39769v1
