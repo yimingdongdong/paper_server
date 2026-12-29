@@ -1,65 +1,65 @@
 # AI x Bio 每日情报
 
-> 生成时间 2026-12-28 07:37，由 DeepSeek 精筛。
+> 生成时间 2026-12-29 07:52，由 DeepSeek 精筛。
 
 ## 今日重点
 
-### 1. [arXiv] Correcting Stochastic Sampling in Coupled Flow Matching
-**一句话点评**：指出耦合 flow matching 中速度-分数转换在随机采样下失效的精确条件，并给出免训练修正 PAIRADD，直接关系到 flow matching 采样理论迭代。
-原文：https://arxiv.org/abs/2612.40989v1
+### 1. [arXiv] ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation
+**一句话点评**：双系统强化学习框架，将冻结的专用结构预测模型与推理 LLM 结合，用于从 NMR 谱推断分子结构，属于分子结构解析与 LLM Agent 交叉方向，与分子/结构建模高度相关。
+原文：https://arxiv.org/abs/2612.44685v1
 
-### 2. [arXiv] SDE Matching with Mixture Posteriors
-**一句话点评**：将 SDE Matching 从单高斯后验扩展到高斯混合后验，保持 simulation-free 训练，对多解/分支动力学建模有直接价值。
-原文：https://arxiv.org/abs/2612.41039v1
+### 2. [arXiv] Eliminating Classifier-Free Guidance in Diffusion Transformers with One Linear Layer
+**一句话点评**：用单个线性层在冻结骨干上消除 CFG 的双倍计算开销，是 diffusion 生成模型推理效率的技术迭代，与 flow matching/diffusion 方向直接相关。
+原文：https://arxiv.org/abs/2612.44509v1
 
-### 3. [arXiv] A Favorable Regime Between ODE and SDE for Few-Step Diffusion Sampling
-**一句话点评**：从驱动项协方差与漂移性质刻画少步扩散采样中 ODE/SDE 的质量-覆盖权衡，属于 diffusion 采样器设计的理论推进。
-原文：https://arxiv.org/abs/2612.41046v1
+### 3. [arXiv] Why Do Diffusion Language Models Reuse Occupied Positions? Controlled Interventions on Crystal Generation
+**一句话点评**：在晶体生成任务上诊断 masked diffusion 语言模型的重复占位问题，涉及扩散生成模型在结构化分子/晶体生成中的行为分析，与分子生成和 diffusion 技术迭代相关。
+原文：https://arxiv.org/abs/2612.44461v1
 
-### 4. [arXiv] CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps
-**一句话点评**：免训练采样器通过外推概率流 ODE 修正 token 依赖低估问题，16 步生成千 token，对连续扩散生成模型推理效率有参考意义。
-原文：https://arxiv.org/abs/2612.41338v1
+### 4. [arXiv] Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome
+**一句话点评**：系统评测 DNA 语言模型在同源与重复基因组区域的定位能力，属于生物序列语言模型评测，与蛋白质/核酸语言模型方向相关。
+原文：https://arxiv.org/abs/2612.44391v1
 
-### 5. [arXiv] DFT-level continuum solvation from small molecules to proteins with an equivariant neural network
-**一句话点评**：等变神经网络学习溶剂腔静电势，实现从 104 原子多肽到上万原子蛋白的 DFT 级连续溶剂化，是分子/蛋白物理建模与等变网络的结合。
-原文：https://arxiv.org/abs/2612.40956v1
+### 5. [arXiv] Inverse Forcing for World Action Modeling
+**一句话点评**：提出 Inverse Forcing 训练原则，让 world action model 用自身预测的未来观测与动作去噪当前观测，强化物理动态表征，属于 world model 方向。
+原文：https://arxiv.org/abs/2612.44619v1
 
-### 6. [arXiv] DAIMON: label-free transfer learning for interatomic potentials and electronic couplings across chemical spaces
-**一句话点评**：面向原子间势与电子耦合的无标签迁移学习，强调跨化学空间外推，与分子表示学习和化学空间泛化相关。
-原文：https://arxiv.org/abs/2612.41086v1
+### 6. [arXiv] CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback
+**一句话点评**：训练小模型从验证器反馈写出可执行 world model 程序，针对 RL 中状态转移与奖励预测的失衡问题，属于 world model 与 LLM 训练技巧交叉。
+原文：https://arxiv.org/abs/2612.44518v1
 
-### 7. [arXiv] Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs
-**一句话点评**：揭示高斯化 JEPA 的 Jacobian 体积密度分数可能反向排序，属于 JEPA 表示学习与密度估计的分析性工作。
-原文：https://arxiv.org/abs/2612.41268v1
+### 7. [arXiv] Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence
+**一句话点评**：45B 稀疏 MoE 的 next-frame prediction 世界模型，覆盖多机器人本体并支持零样本控制，是 world model 规模化的重要进展。
+原文：https://arxiv.org/abs/2612.44398v1
 
-### 8. [arXiv] Spatial World Model: Spatially Structured Latent Dynamics and Planning
-**一句话点评**：通过正交性与方向有序性构造空间结构化潜动力学，提升 world model 的可解释性与规划可用性。
-原文：https://arxiv.org/abs/2612.41156v1
+### 8. [arXiv] When Do World Models Get "What If" Right? Auditing Self-Imagined Interventions via Checkpoint-Forked Rung-2 CATE
+**一句话点评**：提出对 world model 反事实干预能力的审计方法，弥补现有基准只评事实轨迹的缺陷，属于 world model 评测方向。
+原文：https://arxiv.org/abs/2612.44547v1
 
-### 9. [arXiv] Strongly Language-Centric Causal World Models
-**一句话点评**：提出以语言为中心的世界模型框架，强调语言粒度与语言-视频生成器耦合，属于 world model 建模范式探索。
-原文：https://arxiv.org/abs/2612.41447v1
+### 9. [arXiv] Harnessing General Foundation Models as World Models
+**一句话点评**：用 harness 调度冻结基础模型做物理预测，通过程序选择与工具扩展降低调用成本，属于 world model 与 Agent 框架结合。
+原文：https://arxiv.org/abs/2612.44233v1
 
-### 10. [arXiv] WorldShop: Training-Free Scene Editing for Interactive World Models
-**一句话点评**：面向自回归世界模型的免训练 rollout 内场景编辑，支持对已生成内容的持久修改，属 world model 交互编辑方向。
-原文：https://arxiv.org/abs/2612.41455v1
+### 10. [arXiv] d3LLM-v2: Ultra-Fast Agentic Diffusion LLM via Reward Gating and Online Distillation
+**一句话点评**：面向 agentic 场景的 diffusion LLM 在线训练方法，处理多轮交互下的精度-并行度权衡，属于 diffusion 模型与 Agent 交叉。
+原文：https://arxiv.org/abs/2612.44293v1
 
-### 11. [arXiv] RSIBench: Can AI Agents Improve Their Own Harnesses?
-**一句话点评**：系统评测 agent 自我改进 harness 的能力与泛化性，是 Agent 框架与递归自改进方向的重要 benchmark。
-原文：https://arxiv.org/abs/2612.41450v1
+### 11. [arXiv] Gradient-Guided Fine-Tuning
+**一句话点评**：用参考答案梯度识别敏感方向并做激活对齐的 SFT 改进方法，属于 LLM 后训练技巧。
+原文：https://arxiv.org/abs/2612.44613v1
 
-### 12. [arXiv] RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents
-**一句话点评**：提出递归自改进框架，统一演化、扩展与内化 agent harness 的 Prompt/Plan/Tool/Memory/Compact 模块。
-原文：https://arxiv.org/abs/2612.41368v1
+### 12. [arXiv] A Few Advantage Signs Can Make or Break On-Policy Distillation
+**一句话点评**：揭示 on-policy distillation 中教师优势符号的少数翻转即可决定成败，属于 LLM 训练/蒸馏技巧的重要诊断。
+原文：https://arxiv.org/abs/2612.44503v1
 
-### 13. [arXiv] Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure
-**一句话点评**：以 claim 树维护长期研究线的多智能体系统，探索跨会话持续研究能力，属多智能体框架方向。
-原文：https://arxiv.org/abs/2612.41435v1
+### 13. [arXiv] ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models
+**一句话点评**：两阶段将非循环 Transformer 转为循环深度模型以增强推理，属于 reasoning model 与后训练技巧。
+原文：https://arxiv.org/abs/2612.44397v1
 
-### 14. [arXiv] Nesterov Policy Optimization
-**一句话点评**：针对 off-policy RL 中策略陈旧与训练-推理不匹配导致的稳定性问题提出优化方法，属 LLM 后训练/RL 技巧。
-原文：https://arxiv.org/abs/2612.41057v1
+### 14. [arXiv] SEAMS: Harness Self-Evolution with Adaptive Modification Scope
+**一句话点评**：让 agent harness 与其修改范围协同自演化，属于 Agent 框架优化方向。
+原文：https://arxiv.org/abs/2612.44407v1
 
-### 15. [arXiv] CREMA: Stable RL in LLMs without importance ratios or router replay
-**一句话点评**：在不使用 importance ratio 与 router replay 的情况下稳定 LLM RL，给出收敛目标分布分析，属 LLM 训练稳定性技巧。
-原文：https://arxiv.org/abs/2612.40955v1
+### 15. [arXiv] AFORTS: Reflective Tree Search with Pareto Guidance for Agentic Workflow Optimization
+**一句话点评**：用反思式树搜索与 Pareto 引导优化 agentic workflow，属于 Agent 框架与多步执行优化。
+原文：https://arxiv.org/abs/2612.44590v1
