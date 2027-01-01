@@ -1,65 +1,65 @@
 # AI x Bio 每日情报
 
-> 生成时间 2026-12-31 07:34，由 DeepSeek 精筛。
+> 生成时间 2027-01-01 07:47，由 DeepSeek 精筛。
 
 ## 今日重点
 
-### 1. [arXiv] Beyond AI structure prediction: Resolving ambiguity with an adaptive Bayesian loop of NMR experiments
-**一句话点评**：将生成模型/LLM 结构预测与 NMR 实验设计闭环结合，用贝叶斯主动学习在候选结构间做实验选择，是结构预测不确定性消解的新范式，与蛋白/分子结构建模高度相关。
-原文：https://arxiv.org/abs/2612.48764v1
+### 1. [arXiv] Circular Topological Transforms: Geometric Chirality with Completeness
+**一句话点评**：面向点云、3D 形状与分子构象的 SE(n)-完备且手性感知的几何表示，直接关系到分子几何深度学习与等变网络的可表达性上限。
+原文：https://arxiv.org/abs/2612.51048v1
 
-### 2. [arXiv] A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system
-**一句话点评**：用生成式语言模型（CIF-LLaMA）从组分直接生成晶体结构并经 DFT 筛选，展示了 LLM 驱动的材料/分子生成与虚拟筛选闭环，方法可迁移到分子生成与候选筛选。
-原文：https://arxiv.org/abs/2612.48995v1
+### 2. [arXiv] LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models
+**一句话点评**：JEPA 世界模型的免动作标签预训练，仅用 1% 标注即达 75% 规划成功率，是 world model / JEPA 方向值得关注的技术迭代。
+原文：https://arxiv.org/abs/2612.51122v1
 
-### 3. [arXiv] CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models
-**一句话点评**：针对连续扩散/flow 语言模型的跨块自投机解码，属于 diffusion/flow 生成模型推理加速的技术迭代，对 flow matching 类生成模型效率优化有参考价值。
-原文：https://arxiv.org/abs/2612.49068v1
+### 3. [arXiv] When Does Prediction Help Planning? A Survey of World Models for Language Agents
+**一句话点评**：系统梳理 126 篇语言智能体世界模型研究，并量化预测保真度与下游规划性能的一致性，适合作为 world model 方向的综述入口。
+原文：https://arxiv.org/abs/2612.51004v1
 
-### 4. [arXiv] Cache Once, Adapt Loops in Looped Diffusion Language Models
-**一句话点评**：分析循环扩散语言模型中跨去噪步的缓存复用问题并提出 COAL 解码器，属于 diffusion 生成模型的结构与推理机制改进。
-原文：https://arxiv.org/abs/2612.48709v1
+### 4. [arXiv] Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior
+**一句话点评**：仅一句跨智能体上下文即可系统性改变 LLM 评测行为，对多智能体框架中的评测污染与行为偏差有直接警示意义。
+原文：https://arxiv.org/abs/2612.51184v1
 
-### 5. [arXiv] HEP-JEPA2: Dissecting Self-supervised Latent Prediction for Collider Physics
-**一句话点评**：对 JEPA 式自监督潜空间预测做系统消融，剖析预测任务与目标如何决定编码器学到什么，对 JEPA/world model 方向有直接方法学价值。
-原文：https://arxiv.org/abs/2612.48890v1
+### 5. [arXiv] Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading
+**一句话点评**：给出 RLVR 中符号对称性与优势中性化的理论刻画，属于 LLM 后训练/推理强化学习的方法论进展。
+原文：https://arxiv.org/abs/2612.51113v1
 
-### 6. [arXiv] COMB: A Factorized Object-Centric World Model, and What Its Structure Buys a Policy
-**一句话点评**：提出按实体属性显式因子化的 object-centric world model，并研究其结构对策略学习的迁移收益，属于 world model 方向的结构化建模探索。
-原文：https://arxiv.org/abs/2612.48739v1
+### 6. [arXiv] SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents
+**一句话点评**：面向全模态智能体的超图长期记忆结构，缓解模态坍缩与召回模态鸿沟，属 Agent 记忆框架方向。
+原文：https://arxiv.org/abs/2612.51000v1
 
-### 7. [arXiv] Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed
-**一句话点评**：指出 world model 的预测误差无法区分“世界变化”与“观测扰动”，并在 V-JEPA 2 上验证，对 world model 的表征与评估有警示意义。
-原文：https://arxiv.org/abs/2612.48619v1
+### 7. [arXiv] OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning
+**一句话点评**：单 rollout 强化学习下的全模态智能体上下文压缩方案，针对窗口饱和与跨折叠信用分配问题。
+原文：https://arxiv.org/abs/2612.50992v1
 
-### 8. [arXiv] Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs
-**一句话点评**：分析多智能体 LLM 隐状态中共享/私有成分的结构，属于 Agent/多智能体框架的表征机制研究。
-原文：https://arxiv.org/abs/2612.49102v1
+### 8. [arXiv] Robust-RSI: Fault Repair in Autonomous Model Training for Recursive Self-Improvement
+**一句话点评**：116 个可执行训练环境构成的基准，考察智能体能否在自主训练流水线中定位并修复故障，属 Agent 自主训练方向。
+原文：https://arxiv.org/abs/2612.50976v1
 
-### 9. [arXiv] ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols
-**一句话点评**：用多参与方会话类型为多智能体交互做形式化协议与运行时治理，兼顾安全性与 token 效率，属于 Agent 框架方向。
-原文：https://arxiv.org/abs/2612.48936v1
+### 9. [arXiv] More Steps Do Not Help: Overcoming Sampling Bias in Time-Series Diffusion Models
+**一句话点评**：揭示扩散采样状态漂移导致均值与功率谱偏差，并提出免重训的前向边缘校准，对 diffusion 采样技术迭代有参考价值。
+原文：https://arxiv.org/abs/2612.50395v1
 
-### 10. [arXiv] Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation
-**一句话点评**：面向开放式任务的 LLM agent 在部署时自动发现评估 rubric，缓解验证-生成鸿沟，属于 Agent 与后训练/自适应方向。
-原文：https://arxiv.org/abs/2612.49083v1
+### 10. [arXiv] Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms
+**一句话点评**：用智能体群体替代梯度下降，通过下一帧预测误差演化可验证的物理模拟器代码，连接 world model 与符号化建模。
+原文：https://arxiv.org/abs/2612.51061v1
 
-### 11. [arXiv] Steering and certified editing with nearest prototypes
-**一句话点评**：用最近原型做有认证保证的模型编辑与隐状态 steering，限制对无关预测的扰动，属于 LLM 行为/编辑与可解释性方向。
-原文：https://arxiv.org/abs/2612.49148v1
+### 11. [arXiv] The Language Model Proposes, the Swarm Refines: Automated Design of Optimization Algorithms
+**一句话点评**：LLM 只负责提出算法、无 LLM 的智能体群体负责精炼，展示了一种低成本的多智能体协同搜索范式。
+原文：https://arxiv.org/abs/2612.50818v1
 
-### 12. [arXiv] Beyond Prompt Activations: Steering Language Models with Completion Trajectories
-**一句话点评**：从模型补全轨迹而非输入 prompt 学习概念方向做激活 steering，方法上改进了 LLM 行为控制。
-原文：https://arxiv.org/abs/2612.48826v1
+### 12. [arXiv] Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning
+**一句话点评**：提出“终态充分性”这一状态追踪判据，揭示准确率掩盖的顺序依赖行为，属 LLM 行为与推理可靠性研究。
+原文：https://arxiv.org/abs/2612.51117v1
 
-### 13. [arXiv] Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models
-**一句话点评**：揭示循环语言模型在不同 loop 间遗忘不均匀、可通过改变循环次数召回“已遗忘”事实，对 LLM 训练/后训练与遗忘机制有启示。
-原文：https://arxiv.org/abs/2612.49111v1
+### 13. [arXiv] Sycophancy as Reweighting: An Interpretable Model of How LLMs Yield to Users
+**一句话点评**：将谄媚行为建模为对初始答案分布的重加权，提供了可解释的 LLM 行为分析框架。
+原文：https://arxiv.org/abs/2612.50619v1
 
-### 14. [arXiv] Reprise: Adapting Post-Trained Reasoning Language Models for Looping
-**一句话点评**：将已后训练的推理模型改造为循环结构以扩展计算深度，属于 reasoning model 与训练技巧方向。
-原文：https://arxiv.org/abs/2612.48999v1
+### 14. [arXiv] Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory
+**一句话点评**：在 7B 到 397B MoE 上系统检验持续学习中的知识保留、事实更新与应用，属 LLM 训练/后训练相关经验研究。
+原文：https://arxiv.org/abs/2612.51103v1
 
-### 15. [arXiv] LoopEdit: Breaking Reasoning Loop Attractors via Single-Token Weight Editing
-**一句话点评**：定位推理模型在低温度解码下的周期性重复为权重锁定的吸引子，并用单 token 权重编辑打破，属于 reasoning model 行为与编辑方向。
-原文：https://arxiv.org/abs/2612.48787v1
+### 15. [arXiv] LoFaR: Understanding RoPE and Extending Models Far Beyond Their Training Length Efficiently
+**一句话点评**：分析 RoPE 各频段作用并提出低频远场位置编码，属 LLM 训练/推理技巧层面的可复用改进。
+原文：https://arxiv.org/abs/2612.50938v1
